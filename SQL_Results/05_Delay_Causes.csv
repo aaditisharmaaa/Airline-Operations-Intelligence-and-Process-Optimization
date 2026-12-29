@@ -1,0 +1,4 @@
+Reporting_Airline,Carrier_Delay_Minutes,Weather_Delay_Minutes,Air_System_Delay_Minutes,Security_Delay_Minutes,Late_Aircraft_Minutes
+AA,2047485.0,293166.0,978295.0,8344.0,3273810.0
+DL,1742867.0,211710.0,1053936.0,3591.0,1275570.0
+UA,1072741.0,192209.0,1580961.0,205.0,1764390.0

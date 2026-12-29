@@ -1,0 +1,13 @@
+Reporting_Airline,Delay_Severity,Total_Flights
+AA,On Time,175975
+AA,15-59 Minutes,40819
+AA,60-119 Minutes,17878
+AA,120+ Minutes,14557
+DL,On Time,207438
+DL,15-59 Minutes,35910
+DL,60-119 Minutes,13370
+DL,120+ Minutes,9137
+UA,On Time,161231
+UA,15-59 Minutes,33126
+UA,60-119 Minutes,12836
+UA,120+ Minutes,11028

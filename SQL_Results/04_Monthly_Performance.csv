@@ -1,0 +1,10 @@
+Airline,Month,Total_Flights,Cancellation_Rate_Pct,On_Time_Rate_Pct
+American Airlines,7,89200,2.29,66.92
+American Airlines,8,84271,1.21,71.54
+American Airlines,9,80751,0.79,73.64
+Delta Air Lines,7,94140,2.4,74.1
+Delta Air Lines,8,91186,1.03,78.38
+Delta Air Lines,9,85470,0.52,81.9
+United Airlines,7,74440,1.95,73.43
+United Airlines,8,74078,1.05,71.92
+United Airlines,9,73829,0.77,76.3

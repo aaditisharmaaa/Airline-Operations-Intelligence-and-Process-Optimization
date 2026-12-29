@@ -1,0 +1,4 @@
+Reporting_Airline,Total_Flights,Carrier_Delay_Per_100_Flights,Weather_Delay_Per_100_Flights,NAS_Delay_Per_100_Flights,Late_Aircraft_Delay_Per_100_Flights
+AA,254222,805.39,115.32,384.82,1287.78
+DL,270796,643.61,78.18,389.2,471.04
+UA,222347,482.46,86.45,711.03,793.53

@@ -1,0 +1,11 @@
+Airport,City,Total_Flights,Cancellation_Rate_Pct,Departure_Delay_Rate_Pct
+DFW,"Dallas/Fort Worth, TX",47866,0.76,38.52
+ORD,"Chicago, IL",51831,2.0,33.04
+MIA,"Miami, FL",19599,2.37,32.91
+JAC,"Jackson, WY",1797,1.39,32.34
+CLT,"Charlotte, NC",29656,0.85,32.05
+BUR,"Burbank, CA",1144,0.79,31.37
+TVC,"Traverse City, MI",515,0.39,29.82
+VPS,"Valparaiso, FL",1253,0.96,29.25
+PBI,"West Palm Beach/Palm Beach, FL",1194,3.52,28.91
+LGA,"New York, NY",14439,4.32,28.66

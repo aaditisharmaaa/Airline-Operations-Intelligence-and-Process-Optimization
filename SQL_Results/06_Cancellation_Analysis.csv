@@ -1,0 +1,10 @@
+Reporting_Airline,Cancellation_Reason,Cancelled_Flights,Cancellation_Share_Pct
+AA,Weather,2473,66.75
+AA,Carrier,645,17.41
+AA,National Air System,587,15.84
+DL,Carrier,1968,53.99
+DL,Weather,1332,36.54
+DL,National Air System,345,9.47
+UA,Weather,2057,73.49
+UA,Carrier,403,14.4
+UA,National Air System,339,12.11

@@ -1,0 +1,4 @@
+Reporting_Airline,Total_Flights,Total_Cancellations,Carrier_Related_Cancellations,Carrier_Delay_Minutes
+AA,254222,3705.0,645,2047485.0
+DL,270796,3645.0,1968,1742867.0
+UA,222347,2799.0,403,1072741.0
