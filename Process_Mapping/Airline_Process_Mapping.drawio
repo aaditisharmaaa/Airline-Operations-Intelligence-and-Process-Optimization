@@ -1,0 +1,197 @@
+<mxfile host="app.diagrams.net" compressed="false" pages="2">
+  <diagram id="as-is" name="AS-IS - Disruption Management">
+    <mxGraphModel dx="1623" dy="1008" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="970" background="#FFFFFF" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#123A62;fontSize=27;fontStyle=1;align=left;verticalAlign=middle;whiteSpace=wrap;" value="AS-IS | Disruption Management Process" vertex="1">
+          <mxGeometry height="42" width="1120" x="40" y="22" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" parent="1" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#475569;fontSize=14;align=left;verticalAlign=middle;whiteSpace=wrap;" value="Illustrative baseline workflow • Independent business analysis project" vertex="1">
+          <mxGeometry height="34" width="1120" x="40" y="65" as="geometry" />
+        </mxCell>
+        <mxCell id="a" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=45;fillColor=#D5EEE8;strokeColor=#217C70;fontColor=#18344F;fontSize=14;fontStyle=1;" value="Flight operations commence" vertex="1">
+          <mxGeometry height="45" width="310" x="445" y="115" as="geometry" />
+        </mxCell>
+        <mxCell id="b" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#DCECF8;strokeColor=#123A62;fontColor=#18344F;fontSize=14;fontFamily=Helvetica;spacing=8;" value="Monitor flight status" vertex="1">
+          <mxGeometry height="50" width="310" x="445" y="178" as="geometry" />
+        </mxCell>
+        <mxCell id="c" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFF0CF;strokeColor=#A16B20;fontColor=#18344F;fontSize=13;fontStyle=1;spacing=4;" value="Disruption identified?" vertex="1">
+          <mxGeometry height="90" width="270" x="465" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="d" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#DCECF8;strokeColor=#123A62;fontColor=#18344F;fontSize=14;fontFamily=Helvetica;spacing=8;" value="Continue normal operations" vertex="1">
+          <mxGeometry height="55" width="280" x="850" y="268" as="geometry" />
+        </mxCell>
+        <mxCell id="e" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#DCECF8;strokeColor=#123A62;fontColor=#18344F;fontSize=14;fontFamily=Helvetica;spacing=8;" value="Record delay or cancellation" vertex="1">
+          <mxGeometry height="50" width="310" x="445" y="365" as="geometry" />
+        </mxCell>
+        <mxCell id="f" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#DCECF8;strokeColor=#123A62;fontColor=#18344F;fontSize=14;fontFamily=Helvetica;spacing=8;" value="Classify disruption cause" vertex="1">
+          <mxGeometry height="50" width="310" x="445" y="435" as="geometry" />
+        </mxCell>
+        <mxCell id="g" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#DCECF8;strokeColor=#123A62;fontColor=#18344F;fontSize=14;fontFamily=Helvetica;spacing=8;" value="Notify relevant operations team" vertex="1">
+          <mxGeometry height="50" width="310" x="445" y="505" as="geometry" />
+        </mxCell>
+        <mxCell id="h" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#DCECF8;strokeColor=#123A62;fontColor=#18344F;fontSize=14;fontFamily=Helvetica;spacing=8;" value="Coordinate corrective action" vertex="1">
+          <mxGeometry height="50" width="310" x="445" y="575" as="geometry" />
+        </mxCell>
+        <mxCell id="i" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#DCECF8;strokeColor=#123A62;fontColor=#18344F;fontSize=14;fontFamily=Helvetica;spacing=8;" value="Update operational records" vertex="1">
+          <mxGeometry height="50" width="310" x="445" y="645" as="geometry" />
+        </mxCell>
+        <mxCell id="j" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#DCECF8;strokeColor=#123A62;fontColor=#18344F;fontSize=14;fontFamily=Helvetica;spacing=8;" value="Review historical performance" vertex="1">
+          <mxGeometry height="50" width="310" x="445" y="715" as="geometry" />
+        </mxCell>
+        <mxCell id="k" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=45;fillColor=#D5EEE8;strokeColor=#217C70;fontColor=#18344F;fontSize=14;fontStyle=1;" value="Complete operational review" vertex="1">
+          <mxGeometry height="48" width="310" x="445" y="805" as="geometry" />
+        </mxCell>
+        <mxCell id="n1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F1F5F9;strokeColor=#B6C7D8;fontColor=#334155;fontSize=13;align=left;verticalAlign=middle;spacing=12;" value="&lt;b&gt;Assumed improvement opportunities&lt;/b&gt;&lt;br&gt;&lt;br&gt;• Reactive issue identification&lt;br&gt;• Fragmented review and escalation&lt;br&gt;• Limited comparative KPI visibility&lt;br&gt;• No structured scenario assessment" vertex="1">
+          <mxGeometry height="210" width="330" x="55" y="385" as="geometry" />
+        </mxCell>
+        <mxCell id="n2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F1F5F9;strokeColor=#B6C7D8;fontColor=#334155;fontSize=13;align=left;verticalAlign=middle;spacing=12;" value="&lt;b&gt;Scope note:&lt;/b&gt; This is a hypothetical AS-IS process for comparison, not a verified workflow of any actual airline." vertex="1">
+          <mxGeometry height="52" width="1090" x="55" y="885" as="geometry" />
+        </mxCell>
+        <mxCell id="chain-0" edge="1" parent="1" source="a" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#123A62;strokeWidth=2;fontColor=#18344F;fontSize=12;labelBackgroundColor=#FFFFFF;" target="b" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="chain-1" edge="1" parent="1" source="b" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#123A62;strokeWidth=2;fontColor=#18344F;fontSize=12;labelBackgroundColor=#FFFFFF;" target="c" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="yes" edge="1" parent="1" source="c" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#123A62;strokeWidth=2;fontColor=#18344F;fontSize=12;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="e" value="Yes">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="no" edge="1" parent="1" source="c" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#123A62;strokeWidth=2;fontColor=#18344F;fontSize=12;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="d" value="No">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="step-0" edge="1" parent="1" source="e" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#123A62;strokeWidth=2;fontColor=#18344F;fontSize=12;labelBackgroundColor=#FFFFFF;" target="f" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="step-1" edge="1" parent="1" source="f" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#123A62;strokeWidth=2;fontColor=#18344F;fontSize=12;labelBackgroundColor=#FFFFFF;" target="g" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="step-2" edge="1" parent="1" source="g" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#123A62;strokeWidth=2;fontColor=#18344F;fontSize=12;labelBackgroundColor=#FFFFFF;" target="h" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="step-3" edge="1" parent="1" source="h" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#123A62;strokeWidth=2;fontColor=#18344F;fontSize=12;labelBackgroundColor=#FFFFFF;" target="i" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="step-4" edge="1" parent="1" source="i" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#123A62;strokeWidth=2;fontColor=#18344F;fontSize=12;labelBackgroundColor=#FFFFFF;" target="j" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="step-5" edge="1" parent="1" source="j" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#123A62;strokeWidth=2;fontColor=#18344F;fontSize=12;labelBackgroundColor=#FFFFFF;" target="k" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="normal-end" edge="1" parent="1" source="d" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#123A62;strokeWidth=2;fontColor=#18344F;fontSize=12;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=1;entryY=0.5;" target="k" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="990" y="829" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="to-be" name="TO-BE - Data-Driven Improvement">
+    <mxGraphModel dx="1546" dy="960" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="970" background="#FFFFFF" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#123A62;fontSize=27;fontStyle=1;align=left;verticalAlign=middle;whiteSpace=wrap;" value="TO-BE | Data-Driven Operational Improvement" vertex="1">
+          <mxGeometry height="42" width="1120" x="40" y="22" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" parent="1" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#475569;fontSize=14;align=left;verticalAlign=middle;whiteSpace=wrap;" value="Proposed periodic performance review • SQL, Power BI, scenario modelling and Jira" vertex="1">
+          <mxGeometry height="34" width="1120" x="40" y="65" as="geometry" />
+        </mxCell>
+        <mxCell id="a" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=45;fillColor=#D5EEE8;strokeColor=#217C70;fontColor=#18344F;fontSize=14;fontStyle=1;" value="Start periodic performance review" vertex="1">
+          <mxGeometry height="45" width="350" x="425" y="112" as="geometry" />
+        </mxCell>
+        <mxCell id="b" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#DCECF8;strokeColor=#123A62;fontColor=#18344F;fontSize=14;fontFamily=Helvetica;spacing=8;" value="Import and validate historical flight records" vertex="1">
+          <mxGeometry height="54" width="350" x="425" y="173" as="geometry" />
+        </mxCell>
+        <mxCell id="c" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#DCECF8;strokeColor=#123A62;fontColor=#18344F;fontSize=14;fontFamily=Helvetica;spacing=8;" value="Refresh operational KPI and disruption dashboards" vertex="1">
+          <mxGeometry height="55" width="350" x="425" y="243" as="geometry" />
+        </mxCell>
+        <mxCell id="d" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#DCECF8;strokeColor=#123A62;fontColor=#18344F;fontSize=14;fontFamily=Helvetica;spacing=8;" value="Benchmark airlines; identify high-disruption routes" vertex="1">
+          <mxGeometry height="56" width="350" x="425" y="314" as="geometry" />
+        </mxCell>
+        <mxCell id="e" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFF0CF;strokeColor=#A16B20;fontColor=#18344F;fontSize=13;fontStyle=1;spacing=4;" value="Carrier-related disruption identified as a priority?" vertex="1">
+          <mxGeometry height="118" width="420" x="390" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="f" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#DCECF8;strokeColor=#123A62;fontColor=#18344F;fontSize=14;fontFamily=Helvetica;spacing=8;" value="Evaluate 5%, 10% and 15% reduction scenarios" vertex="1">
+          <mxGeometry height="66" width="350" x="65" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="g" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#DCECF8;strokeColor=#123A62;fontColor=#18344F;fontSize=14;fontFamily=Helvetica;spacing=8;" value="Investigate other recorded causes and route-level patterns" vertex="1">
+          <mxGeometry height="66" width="350" x="785" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="h" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#DCECF8;strokeColor=#123A62;fontColor=#18344F;fontSize=14;fontFamily=Helvetica;spacing=8;" value="Prioritise recommendations; document owner and acceptance criteria in Jira" vertex="1">
+          <mxGeometry height="65" width="350" x="425" y="616" as="geometry" />
+        </mxCell>
+        <mxCell id="i" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#DCECF8;strokeColor=#123A62;fontColor=#18344F;fontSize=14;fontFamily=Helvetica;spacing=8;" value="Review proposed actions and validate requirements" vertex="1">
+          <mxGeometry height="55" width="350" x="425" y="705" as="geometry" />
+        </mxCell>
+        <mxCell id="j" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#DCECF8;strokeColor=#123A62;fontColor=#18344F;fontSize=14;fontFamily=Helvetica;spacing=8;" value="Schedule follow-up KPI review and update backlog" vertex="1">
+          <mxGeometry height="55" width="350" x="425" y="780" as="geometry" />
+        </mxCell>
+        <mxCell id="k" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=45;fillColor=#D5EEE8;strokeColor=#217C70;fontColor=#18344F;fontSize=14;fontStyle=1;" value="Complete review cycle" vertex="1">
+          <mxGeometry height="46" width="350" x="425" y="851" as="geometry" />
+        </mxCell>
+        <mxCell id="n1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F1F5F9;strokeColor=#B6C7D8;fontColor=#334155;fontSize=13;align=left;verticalAlign=middle;spacing=12;" value="&lt;b&gt;Evidence inputs&lt;/b&gt;&lt;br&gt;On-time rate, cancellation rate, delay causes, route volume and competitive performance gaps." vertex="1">
+          <mxGeometry height="106" width="310" x="55" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="n2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F1F5F9;strokeColor=#B6C7D8;fontColor=#334155;fontSize=13;align=left;verticalAlign=middle;spacing=12;" value="&lt;b&gt;Model boundary&lt;/b&gt;&lt;br&gt;Scenario estimates apply to carrier-related disruptions only; other causes and flight volume are held constant." vertex="1">
+          <mxGeometry height="118" width="310" x="835" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="n3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F1F5F9;strokeColor=#B6C7D8;fontColor=#334155;fontSize=13;align=left;verticalAlign=middle;spacing=12;" value="&lt;b&gt;Scope note:&lt;/b&gt; Proposed workflow for a simulated initiative; no live system integration, actual airline adoption or realised benefits claimed." vertex="1">
+          <mxGeometry height="40" width="1090" x="55" y="918" as="geometry" />
+        </mxCell>
+        <mxCell id="chain-0" edge="1" parent="1" source="a" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#123A62;strokeWidth=2;fontColor=#18344F;fontSize=12;labelBackgroundColor=#FFFFFF;" target="b" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="chain-1" edge="1" parent="1" source="b" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#123A62;strokeWidth=2;fontColor=#18344F;fontSize=12;labelBackgroundColor=#FFFFFF;" target="c" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="chain-2" edge="1" parent="1" source="c" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#123A62;strokeWidth=2;fontColor=#18344F;fontSize=12;labelBackgroundColor=#FFFFFF;" target="d" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="chain-3" edge="1" parent="1" source="d" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#123A62;strokeWidth=2;fontColor=#18344F;fontSize=12;labelBackgroundColor=#FFFFFF;" target="e" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="yes" edge="1" parent="1" source="e" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#123A62;strokeWidth=2;fontColor=#18344F;fontSize=12;labelBackgroundColor=#FFFFFF;exitX=0;exitY=0.5;entryX=0.5;entryY=0;" target="f" value="Yes">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="240" y="436" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="no" edge="1" parent="1" source="e" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#123A62;strokeWidth=2;fontColor=#18344F;fontSize=12;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;entryX=0.5;entryY=0;" target="g" value="No">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="960" y="436" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="scenario-merge" edge="1" parent="1" source="f" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#123A62;strokeWidth=2;fontColor=#18344F;fontSize=12;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0;entryY=0.5;" target="h" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="240" y="648" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="other-merge" edge="1" parent="1" source="g" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#123A62;strokeWidth=2;fontColor=#18344F;fontSize=12;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=1;entryY=0.5;" target="h" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="960" y="648" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="step-0" edge="1" parent="1" source="h" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#123A62;strokeWidth=2;fontColor=#18344F;fontSize=12;labelBackgroundColor=#FFFFFF;" target="i" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="step-1" edge="1" parent="1" source="i" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#123A62;strokeWidth=2;fontColor=#18344F;fontSize=12;labelBackgroundColor=#FFFFFF;" target="j" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="step-2" edge="1" parent="1" source="j" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#123A62;strokeWidth=2;fontColor=#18344F;fontSize=12;labelBackgroundColor=#FFFFFF;" target="k" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
