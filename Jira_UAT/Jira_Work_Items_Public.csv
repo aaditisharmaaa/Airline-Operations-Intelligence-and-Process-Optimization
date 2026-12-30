@@ -1,0 +1,148 @@
+﻿Issue key,Issue Type,Summary,Status,Resolution,Priority,Labels,Description,Related work item (inward),Related work item (outward),Attachment filename,Comment
+KAN-1,Feature,Operational Performance Monitoring,Done,Done,Medium,operational-kpi; power-bi,"Develop an interactive operational performance dashboard to monitor flight volumes, on-time performance, cancellations and monthly trends across American, Delta and United Airlines.
+
+Acceptance Criteria:
+
+* Display total flights, on-time rate, cancelled flights and cancellation rate.
+* Enable airline and month-based filtering.
+* Reconcile KPI values with SQL analysis.
+* Present operational trends through interactive Power BI visuals.
+
+Business Requirement: BR-01, BR-02, BR-08
+Functional Requirement: FR-03, FR-04, FR-05, FR-12",,KAN-5,,
+KAN-2,Feature,Airline Performance & Competitor Benchmarking,Done,Done,Medium,benchmarking; power-bi,"Develop an interactive benchmarking dashboard to evaluate operational reliability and performance differences across American, Delta and United Airlines.
+
+Acceptance Criteria:
+
+* Display an airline-level operational scorecard.
+* Compare average arrival delay severity.
+* Calculate on-time performance gaps against Delta.
+* Validate the 7.42-percentage-point gap between Delta and American Airlines.
+* Enable monthly performance filtering.
+
+Business Requirement: BR-03, BR-04
+Functional Requirement: FR-06, FR-07, FR-08",,KAN-6,,
+KAN-3,Feature,Flight Disruption & Root Cause Analysis,Done,Done,Medium,disruption-analysis; root-cause-analysis,"Analyse flight delays, cancellation causes and route-level disruptions to identify operational improvement opportunities.
+
+Acceptance Criteria:
+
+* Display delay hours by recorded disruption cause.
+* Compare cancellation reasons across airlines.
+* Identify the top 10 routes by delayed flight volume.
+* Highlight major disruption drivers and actionable findings.
+
+Business Requirement: BR-05, BR-06, BR-09
+Functional Requirement: FR-09, FR-10, FR-11, FR-20",,KAN-7,,
+KAN-4,Feature,Operational Improvement & Scenario Impact Assessment,Done,Done,Medium,process-optimisation; scenario-modelling,"Develop an interactive scenario model to assess the potential impact of reducing carrier-related flight disruptions.
+
+Acceptance Criteria:
+
+* Provide selectable reduction targets of 5%, 10% and 15%.
+* Calculate estimated cancellations and delay hours avoided.
+* Compare baseline and projected cancellation rates.
+* Validate estimated reductions of 452 cancellations and 12,158 delay hours under the 15% scenario.
+* Clearly disclose model assumptions and limitations.
+
+Business Requirement: BR-07, BR-09
+Functional Requirement: FR-13, FR-14, FR-15, FR-16, FR-17, FR-18",,KAN-8,,
+KAN-5,Story,Monitor Operational KPIs,Done,Done,Medium,user-story,"As an Airline Operations Manager,
+I want to view flight volumes, on-time performance and cancellation rates,
+so that I can monitor operational reliability and identify performance issues.
+
+Acceptance Criteria:
+
+* Total flights: 747,365.
+* Cancelled flights: 10,149.
+* On-time rate: 74.27%.
+* Cancellation rate: 1.36%.
+* KPI values update when applicable filters are selected.
+
+Requirement Reference: FR-03, FR-12
+
+Related Feature: Operational Performance Monitoring",KAN-1,,,
+KAN-6,Story,Identify Competitive Performance Gaps,Done,Done,Medium,user-story,"As a Senior Management Stakeholder,
+I want to compare operational performance across competing airlines,
+so that I can identify performance gaps and improvement priorities.
+
+Acceptance Criteria:
+
+* Display airline-level on-time rates.
+* Use Delta Air Lines as the performance benchmark.
+* Identify American Airlines' 7.42-percentage-point performance gap.
+* Compare average arrival delay severity and cancellation rates.
+
+Requirement Reference: FR-04, FR-06, FR-07, FR-08
+Related Feature: Airline Performance & Competitor Benchmarking",KAN-2,,,
+KAN-7,Story,Identify Key Flight Disruption Drivers,Done,Done,Medium,user-story,"As a Flight Operations Manager,
+I want to identify major delay causes, cancellation reasons and high-disruption routes,
+so that I can prioritise operational improvement opportunities.
+
+Acceptance Criteria:
+
+* Display delay hours across recorded disruption categories.
+* Compare cancellation causes by airline.
+* Rank the top 10 routes by delayed flight volume.
+* Identify carrier and late-aircraft delays as major contributors.
+
+Requirement Reference: FR-09, FR-10, FR-11
+Related Feature: Flight Disruption & Root Cause Analysis",KAN-3,,,
+KAN-8,Story,Evaluate Disruption Reduction Scenarios,Done,Done,Medium,user-story,"As an Airline Operations Manager,
+I want to simulate alternative carrier disruption reduction targets,
+so that I can assess potential operational benefits before recommending process improvements.
+
+Acceptance Criteria:
+
+* Allow selection of 5%, 10% and 15% reduction targets.
+* Dynamically calculate estimated cancellations and delay hours avoided.
+* Compare baseline and projected cancellation rates.
+* At 15%, display an estimated 452 fewer cancellations and 12,158 avoided delay hours.
+* Clearly distinguish simulated estimates from actual outcomes.
+
+Requirement Reference: FR-13 to FR-18
+Related Feature: Operational Improvement & Scenario Impact Assessment",KAN-4,,,
+KAN-9,Task,Document Business and Functional Requirements,Done,Done,Medium,confluence; requirements-documentation,"Prepare structured business analysis documentation in Confluence, including the Project Plan, Business Requirements Document and Functional Requirements Document.
+
+Completion Criteria:
+
+* Define business objectives and project scope.
+* Document stakeholder requirements.
+* Establish functional and non-functional requirements.
+* Create a requirements traceability matrix.
+* Document acceptance criteria, risks and constraints.
+
+Deliverable: Confluence Project Documentation",,,,
+KAN-10,Task,Develop AS-IS and TO-BE Process Workflows,Done,Done,Medium,draw-io; process-mapping,"Develop an illustrative baseline disruption management workflow and propose a data-driven operational improvement process using draw.io.
+
+Completion Criteria:
+
+* Document the hypothetical AS-IS disruption management process.
+* Identify potential process gaps and improvement opportunities.
+* Develop the proposed TO-BE workflow incorporating KPI monitoring, benchmarking and scenario evaluation.
+* Document process assumptions and limitations.
+* Export both process diagrams in editable and PDF formats.
+
+Deliverable: Airline Operational Process Mapping",,,,
+KAN-11,Task,Execute User Acceptance Test Cases,Done,Done,Medium,data-validation; uat,"Validate the Power BI reporting solution against documented business and functional requirements.
+
+Completion Criteria:
+
+* Prepare structured acceptance test cases.
+* Cross-validate KPI calculations against SQL and Excel outputs.
+* Verify airline and month filters.
+* Test all three disruption reduction scenarios.
+* Record expected results, actual results and Pass/Fail status.
+* Document and resolve any identified discrepancies.
+
+Deliverable: User Acceptance Testing and Validation Report",,,User_Acceptance_Testing_Validation_Report.pdf,"Validation completed successfully. All 12 test cases passed. Core KPIs and scenario estimates were reconciled across saved SQL outputs, Excel and Power BI. The identified rounding discrepancy was resolved. Final validation report attached."
+KAN-12,Task,Finalise Project Documentation & Portfolio Delivery,In Progress,,Medium,github; project-delivery,"Consolidate analytical and business analysis deliverables into a structured GitHub portfolio repository.
+
+Completion Criteria:
+
+* Organise SQL queries, Excel models and Power BI deliverables.
+* Include business and functional requirements documentation.
+* Include process maps, Jira evidence and acceptance testing results.
+* Prepare executive presentation and business recommendations.
+* Develop a comprehensive README documenting methodology, findings and limitations.
+* Verify repository accessibility.
+
+Deliverable: Airline Operational Intelligence GitHub Repository",,,,
